@@ -1,0 +1,44 @@
+<svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a8a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="planeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0ea5e9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sky background -->
+  <rect width="1200" height="800" fill="url(#skyGradient)"/>
+  
+  <!-- Clouds -->
+  <ellipse cx="200" cy="150" rx="80" ry="40" fill="white" opacity="0.1"/>
+  <ellipse cx="280" cy="140" rx="100" ry="50" fill="white" opacity="0.15"/>
+  <ellipse cx="1000" cy="200" rx="120" ry="45" fill="white" opacity="0.1"/>
+  
+  <!-- Airplane -->
+  <g transform="translate(400, 300)">
+    <!-- Fuselage -->
+    <rect x="0" y="-15" width="300" height="30" rx="15" fill="url(#planeGradient)"/>
+    
+    <!-- Cockpit -->
+    <circle cx="20" cy="0" r="12" fill="#0ea5e9" opacity="0.8"/>
+    
+    <!-- Wings -->
+    <ellipse cx="150" cy="0" rx="200" ry="40" fill="url(#planeGradient)" opacity="0.9"/>
+    
+    <!-- Tail -->
+    <polygon points="280,-20 320,-30 300,0 320,30 280,20" fill="url(#planeGradient)"/>
+    
+    <!-- Windows -->
+    <circle cx="60" cy="-8" r="4" fill="#fff" opacity="0.6"/>
+    <circle cx="100" cy="-8" r="4" fill="#fff" opacity="0.6"/>
+    <circle cx="140" cy="-8" r="4" fill="#fff" opacity="0.6"/>
+  </g>
+  
+  <!-- Trail line -->
+  <path d="M 100 320 Q 200 280 400 300" stroke="#0ea5e9" stroke-width="2" fill="none" opacity="0.3"/>
+  <path d="M 120 340 Q 220 300 420 320" stroke="#06b6d4" stroke-width="2" fill="none" opacity="0.2"/>
+</svg>

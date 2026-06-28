@@ -1,0 +1,68 @@
+/* stylelint-disable at-rule-no-unknown */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* stylelint-enable at-rule-no-unknown */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0B0F19;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #F8FAFC;
+}
+
+button,
+input {
+  font-family: inherit;
+
+
+.dashboard-scale-85 {
+  transform: scale(0.85);
+  transform-origin: top left;
+  width: 117.647%;
+  min-height: 117.647vh;
+}
+.dashboard-viewport {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: #0b0f19;
+}
+
+.dashboard-scale-responsive {
+  transform: scale(0.85);
+  transform-origin: top left;
+  width: 117.647%;
+  min-height: 117.647vh;
+}
+
+/* Medium laptop screens */
+@media (max-width: 1440px) {
+  .dashboard-scale-responsive {
+    transform: scale(0.8);
+    width: 125%;
+    min-height: 125vh;
+  }
+}
+
+/* Smaller laptop screens */
+@media (max-width: 1280px) {
+  .dashboard-scale-responsive {
+    transform: scale(0.75);
+    width: 133.333%;
+    min-height: 133.333vh;
+  }
+}
+
+/* Very small screens */
+@media (max-width: 1100px) {
+  .dashboard-scale-responsive {
+    transform: scale(0.7);
+    width: 142.857%;
+    min-height: 142.857vh;
+  }
+}
+}
